@@ -1,0 +1,157 @@
+<html>
+
+<head>
+	<title>TestNG: Test</title>
+	<link href="../testng.css" rel="stylesheet" type="text/css" />
+	<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+	<style type="text/css">
+		.log {
+			display: none;
+		}
+
+		.stack-trace {
+			display: none;
+		}
+	</style>
+	<script type="text/javascript">
+		<!--
+		function flip(e) {
+		  current = e.style.display;
+		  if (current == 'block') {
+			e.style.display = 'none';
+			return 0;
+		  }
+		  else {
+			e.style.display = 'block';
+			return 1;
+		  }
+		}
+		
+		function toggleBox(szDivId, elem, msg1, msg2)
+		{
+		  var res = -1;  if (document.getElementById) {
+			res = flip(document.getElementById(szDivId));
+		  }
+		  else if (document.all) {
+			// this is the way old msie versions work
+			res = flip(document.all[szDivId]);
+		  }
+		  if(elem) {
+			if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+		  }
+		
+		}
+		
+		function toggleAllBoxes() {
+		  if (document.getElementsByTagName) {
+			d = document.getElementsByTagName('div');
+			for (i = 0; i < d.length; i++) {
+			  if (d[i].className == 'log') {
+				flip(d[i]);
+			  }
+			}
+		  }
+		}
+		
+		// -->
+	</script>
+
+</head>
+
+<body>
+	<h2 align='center'>Test</h2>
+	<table border='1' align="center">
+		<tr>
+			<td>Tests passed/Failed/Skipped:</td>
+			<td>4/0/0</td>
+		</tr>
+		<tr>
+			<td>Started on:</td>
+			<td>Sat May 09 23:46:00 IST 2026</td>
+		</tr>
+		<tr>
+			<td>Total time:</td>
+			<td>19 seconds (19380 ms)</td>
+		</tr>
+		<tr>
+			<td>Included groups:</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Excluded groups:</td>
+			<td></td>
+		</tr>
+	</table>
+	<p />
+	<small><i>(Hover the method name to see the test class name)</i></small>
+	<p />
+	<table width='100%' border='1' class='invocation-passed'>
+		<tr>
+			<td colspan='4' align='center'><b>PASSED TESTS</b></td>
+		</tr>
+		<tr>
+			<td><b>Test method</b></td>
+			<td><b>Attribute(s)</b></td>
+			<td width="30%"><b>Exception</b></td>
+			<td width="10%"><b>Time (seconds)</b></td>
+			<td><b>Instance</b></td>
+		</tr>
+		<tr>
+			<td title='com.demowebshop.login.LoginTest.LoginAsValidUser()'><b>LoginAsValidUser</b><br>Test class:
+				com.demowebshop.login.LoginTest<br />
+				<a href="#Output-559448159"
+					onClick='toggleBox("Output-559448159", this, "Show output", "Hide output");'>Show output</a>
+
+				<a href="#Output-559448159" onClick="toggleAllBoxes();">Show all outputs</a>
+				<div class='log' id="Output-559448159">
+					My account page is displayed succesfully<br />
+					home page is displayed <br />
+				</div>
+			</td>
+			<td></td>
+			<td>6</td>
+			<td>com.demowebshop.login.LoginTest@55fe41ea</td>
+		</tr>
+		<tr>
+			<td title='com.demowebshop.computers.DekstopTest.addProductToCart()'><b>addProductToCart</b><br>Test class:
+				com.demowebshop.computers.DekstopTest</td>
+			<td></td>
+			<td>9</td>
+			<td>com.demowebshop.computers.DekstopTest@3d285d7e</td>
+		</tr>
+		<tr>
+			<td title='com.demowebshop.register.RegisterNewUserTest.NewUserRegistration()'>
+				<b>NewUserRegistration</b><br>Test class: com.demowebshop.register.RegisterNewUserTest<br />
+				<a href="#Output-2102178855"
+					onClick='toggleBox("Output-2102178855", this, "Show output", "Hide output");'>Show output</a>
+
+				<a href="#Output-2102178855" onClick="toggleAllBoxes();">Show all outputs</a>
+				<div class='log' id="Output-2102178855">
+					Test case is : pass...<br />
+				</div>
+			</td>
+			<td></td>
+			<td>8</td>
+			<td>com.demowebshop.register.RegisterNewUserTest@1c1bbc4e</td>
+		</tr>
+		<tr>
+			<td title='com.demowebshop.login.LoginTest.RecoverPassword()'><b>RecoverPassword</b><br>Test class:
+				com.demowebshop.login.LoginTest<br />
+				<a href="#Output-1024065937"
+					onClick='toggleBox("Output-1024065937", this, "Show output", "Hide output");'>Show output</a>
+
+				<a href="#Output-1024065937" onClick="toggleAllBoxes();">Show all outputs</a>
+				<div class='log' id="Output-1024065937">
+					Test Case is Sucessfully pass...<br />
+				</div>
+			</td>
+			<td></td>
+			<td>3</td>
+			<td>com.demowebshop.login.LoginTest@55fe41ea</td>
+		</tr>
+	</table>
+	<p>
+</body>
+
+</html>

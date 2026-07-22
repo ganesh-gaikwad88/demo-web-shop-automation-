@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Executing On Start]]>
+    </line>
+    <line>
+      <![CDATA[Executing On Test Start]]>
+    </line>
+    <line>
+      <![CDATA[Executing On Test Faliure]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-05-18T14:52:02 IST" name="Default suite" finished-at="2026-05-18T14:52:17 IST" duration-ms="15389">
+    <groups>
+      <group name="Regression">
+        <method signature="RegisterNewUserTest.NewUserRegistration()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" name="NewUserRegistration" class="com.demowebshop.register.RegisterNewUserTest"/>
+      </group> <!-- Regression -->
+      <group name="System">
+        <method signature="RegisterNewUserTest.NewUserRegistration()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" name="NewUserRegistration" class="com.demowebshop.register.RegisterNewUserTest"/>
+      </group> <!-- System -->
+    </groups>
+    <test started-at="2026-05-18T14:52:02 IST" name="Default test" finished-at="2026-05-18T14:52:17 IST" duration-ms="15389">
+      <class name="com.demowebshop.register.RegisterNewUserTest">
+        <test-method is-config="true" signature="configBeforeSuite()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:02 IST" name="configBeforeSuite" finished-at="2026-05-18T14:52:02 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeSuite -->
+        <test-method is-config="true" signature="configBeforeTest()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:02 IST" name="configBeforeTest" finished-at="2026-05-18T14:52:02 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeTest -->
+        <test-method is-config="true" signature="configBeforeClass()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:02 IST" name="configBeforeClass" finished-at="2026-05-18T14:52:02 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeClass -->
+        <test-method is-config="true" signature="configBeforeMethod()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:02 IST" name="configBeforeMethod" finished-at="2026-05-18T14:52:13 IST" duration-ms="10613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeMethod -->
+        <test-method signature="NewUserRegistration()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:13 IST" name="NewUserRegistration" finished-at="2026-05-18T14:52:17 IST" duration-ms="3824" status="FAIL">
+          <exception class="org.openqa.selenium.WebDriverException">
+            <message>
+              <![CDATA[unknown error: failed to change window state to 'normal', current state is 'maximized'
+  (Session info: chrome=148.0.7778.168)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [33be3a2d6d7b541402c607c63546760b, maximizeCurrentWindow {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.168, chrome: {chromedriverVersion: 148.0.7778.167 (65db666ac2c..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54003}, goog:processID: 8584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54003/devtoo..., se:cdpVersion: 148.0.7778.168, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 33be3a2d6d7b541402c607c63546760b]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.WebDriverException: unknown error: failed to change window state to 'normal', current state is 'maximized'
+  (Session info: chrome=148.0.7778.168)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [33be3a2d6d7b541402c607c63546760b, maximizeCurrentWindow {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.168, chrome: {chromedriverVersion: 148.0.7778.167 (65db666ac2c..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54003}, goog:processID: 8584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54003/devtoo..., se:cdpVersion: 148.0.7778.168, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 33be3a2d6d7b541402c607c63546760b
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:638)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:642)
+at org.openqa.selenium.remote.RemoteWebDriver$RemoteWebDriverOptions$RemoteWindow.maximize(RemoteWebDriver.java:1098)
+at com.demowebshop.generic_utility.WebDriverUtility.maximizeBrowser(WebDriverUtility.java:72)
+at com.demowebshop.register.RegisterNewUserTest.NewUserRegistration(RegisterNewUserTest.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.WebDriverException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Executing On Test Start]]>
+            </line>
+            <line>
+              <![CDATA[Executing On Test Faliure]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- NewUserRegistration -->
+        <test-method is-config="true" signature="configAfterMethod()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:17 IST" name="configAfterMethod" finished-at="2026-05-18T14:52:17 IST" duration-ms="442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterMethod -->
+        <test-method is-config="true" signature="configAfterClass()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:17 IST" name="configAfterClass" finished-at="2026-05-18T14:52:17 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterClass -->
+        <test-method is-config="true" signature="configAfterTest()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:17 IST" name="configAfterTest" finished-at="2026-05-18T14:52:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterTest -->
+        <test-method is-config="true" signature="configAfterSuite()[pri:0, instance:com.demowebshop.register.RegisterNewUserTest@367ffa75]" started-at="2026-05-18T14:52:18 IST" name="configAfterSuite" finished-at="2026-05-18T14:52:18 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterSuite -->
+      </class> <!-- com.demowebshop.register.RegisterNewUserTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
